@@ -66,4 +66,4 @@ create policy "fotos admin editar" on storage.objects for update using (bucket_i
 create policy "fotos admin borrar" on storage.objects for delete using (bucket_id = 'images' and is_admin());
 
 -- Administrador (creá antes el usuario en Authentication > Users con ese mismo correo)
-insert into admins (email) values ('presentadofacudo754@gmail.com') on conflict do nothing;
+insert into admins (email) values ('magonma1979@hotmail.com') on conflict do nothing;
